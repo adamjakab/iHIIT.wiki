@@ -1,0 +1,1 @@
+* [iHIIT on Garmin Connect IQ Store](https://apps.garmin.com/en-US/apps/bc02f0f2-9d7d-4476-8aaf-ef99f2e78c33)
